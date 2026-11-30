@@ -1,7 +1,7 @@
 {
  "studiengang": "M.Sc. Maschinenwesen (TUM School of Engineering and Design)",
  "spo": "[20241] Maschinenwesen",
- "stand": "2026-11-23",
+ "stand": "2026-11-30",
  "studienjahr": "2026/27",
  "quellen": [
   {
@@ -7058,6 +7058,32 @@
    "grundlageFuer": []
   },
   {
+   "id": "5035873",
+   "kennung": "SZ0370",
+   "titel": "Deutsch als Fremdsprache A2.1 Kompakt",
+   "titelEn": "",
+   "ects": 4,
+   "turnus": "?",
+   "sprache": "?",
+   "spracheRaw": "",
+   "lehrstuhl": "",
+   "verantwortlich": "",
+   "praesenz": "",
+   "inhalt": "",
+   "lernziele": "",
+   "voraussetzungen": "",
+   "pruefung": "",
+   "bereiche": [
+    "UE"
+   ],
+   "pfade": [
+    "Überfachliche Ergänzung › Angebote des Sprachenzentrums › [SZ0003-03] TUM Sprachenzentrum Deutsch als Fremdsprache"
+   ],
+   "fokus": [],
+   "bautAuf": [],
+   "grundlageFuer": []
+  },
+  {
    "id": "1162965",
    "kennung": "SZ0322",
    "titel": "Deutsch als Fremdsprache A2.1 plus A2.2",
@@ -7089,6 +7115,32 @@
    "titel": "Deutsch als Fremdsprache A2.2",
    "titelEn": "",
    "ects": 6,
+   "turnus": "?",
+   "sprache": "?",
+   "spracheRaw": "",
+   "lehrstuhl": "",
+   "verantwortlich": "",
+   "praesenz": "",
+   "inhalt": "",
+   "lernziele": "",
+   "voraussetzungen": "",
+   "pruefung": "",
+   "bereiche": [
+    "UE"
+   ],
+   "pfade": [
+    "Überfachliche Ergänzung › Angebote des Sprachenzentrums › [SZ0003-03] TUM Sprachenzentrum Deutsch als Fremdsprache"
+   ],
+   "fokus": [],
+   "bautAuf": [],
+   "grundlageFuer": []
+  },
+  {
+   "id": "5035878",
+   "kennung": "SZ0371",
+   "titel": "Deutsch als Fremdsprache A2.2 Kompakt",
+   "titelEn": "",
+   "ects": 4,
    "turnus": "?",
    "sprache": "?",
    "spracheRaw": "",
@@ -7353,6 +7405,32 @@
    "titel": "Deutsch als Fremdsprache B1.2 plus",
    "titelEn": "",
    "ects": 8,
+   "turnus": "?",
+   "sprache": "?",
+   "spracheRaw": "",
+   "lehrstuhl": "",
+   "verantwortlich": "",
+   "praesenz": "",
+   "inhalt": "",
+   "lernziele": "",
+   "voraussetzungen": "",
+   "pruefung": "",
+   "bereiche": [
+    "UE"
+   ],
+   "pfade": [
+    "Überfachliche Ergänzung › Angebote des Sprachenzentrums › [SZ0003-03] TUM Sprachenzentrum Deutsch als Fremdsprache"
+   ],
+   "fokus": [],
+   "bautAuf": [],
+   "grundlageFuer": []
+  },
+  {
+   "id": "5038978",
+   "kennung": "SZ0372",
+   "titel": "Deutsch als Fremdsprache B1/B2 - Brücke Kompakt",
+   "titelEn": "",
+   "ects": 4,
    "turnus": "?",
    "sprache": "?",
    "spracheRaw": "",
@@ -7749,6 +7827,32 @@
    "id": "2870702",
    "kennung": "SZ0341",
    "titel": "Deutsch als Fremdsprache C1.1",
+   "titelEn": "",
+   "ects": 3,
+   "turnus": "?",
+   "sprache": "?",
+   "spracheRaw": "",
+   "lehrstuhl": "",
+   "verantwortlich": "",
+   "praesenz": "",
+   "inhalt": "",
+   "lernziele": "",
+   "voraussetzungen": "",
+   "pruefung": "",
+   "bereiche": [
+    "UE"
+   ],
+   "pfade": [
+    "Überfachliche Ergänzung › Angebote des Sprachenzentrums › [SZ0003-03] TUM Sprachenzentrum Deutsch als Fremdsprache"
+   ],
+   "fokus": [],
+   "bautAuf": [],
+   "grundlageFuer": []
+  },
+  {
+   "id": "2870708",
+   "kennung": "SZ0342",
+   "titel": "Deutsch als Fremdsprache C1.2",
    "titelEn": "",
    "ects": 3,
    "turnus": "?",
@@ -10348,6 +10452,32 @@
    "grundlageFuer": []
   },
   {
+   "id": "4714403",
+   "kennung": "SZ04113",
+   "titel": "Englisch - English through Board Games B2-C2",
+   "titelEn": "",
+   "ects": 2,
+   "turnus": "?",
+   "sprache": "?",
+   "spracheRaw": "",
+   "lehrstuhl": "",
+   "verantwortlich": "",
+   "praesenz": "",
+   "inhalt": "",
+   "lernziele": "",
+   "voraussetzungen": "",
+   "pruefung": "",
+   "bereiche": [
+    "UE"
+   ],
+   "pfade": [
+    "Überfachliche Ergänzung › Angebote des Sprachenzentrums › [SZ0003-04] TUM Sprachenzentrum Englisch"
+   ],
+   "fokus": [],
+   "bautAuf": [],
+   "grundlageFuer": []
+  },
+  {
    "id": "831206",
    "kennung": "SZ0418",
    "titel": "Englisch - English Through Cinema C1",
@@ -11006,6 +11136,34 @@
    ],
    "pfade": [
     "Überfachliche Ergänzung › Angebote Kontextstudium › Entrepreneurship"
+   ],
+   "fokus": [
+    "wirtschaft"
+   ],
+   "bautAuf": [],
+   "grundlageFuer": []
+  },
+  {
+   "id": "1430349",
+   "kennung": "WI001185",
+   "titel": "Entrepreneurial, Strategic, and International Management",
+   "titelEn": "",
+   "ects": 6,
+   "turnus": "WiSe",
+   "sprache": "en",
+   "spracheRaw": "Englisch",
+   "lehrstuhl": "Lehrstuhl für Entrepreneurial Behavior (Prof. Breugst)",
+   "verantwortlich": "Nicola Breugst",
+   "praesenz": "60",
+   "inhalt": "Entrepreneurship provides students with knowledge of the theoretical concepts and models of entrepreneurship. The set up of this first part is twofold:\n(1) Students will acquire in-depth theoretical knowledge on:\n- Definitions, regional aspects, and special forms of entrepreneurship in a complex and uncertain environment\n- Entrepreneurial individuals, including their personality, creativity, idea development, cognition, opportunity recognition, decision making, and affect\n- Entrepreneurial firms, including their growth strategies, strategic alliances, and resources.\n(2) Beyond that, students will engage in break out group workshops to personally experience the process of opportunity recognition and development. In these workshops they will work in teams and apply theoretical models from academic literature to real world entrepreneurial problems. Furthermore, students give presentations …",
+   "lernziele": "First, students will know and be able to explain basic concepts of entrepreneurship including basic definitions, psychological processes and characteristics of the person of the entrepreneur, and potential development paths of young firms. Second, students will transfer this basic knowledge to real world cases. Thus, students will be able to solve entrepreneurial problems in real world settings drawing on theoretical frameworks of the entrepreneurial\nprocess. Third, upon successful completion of this module, students are able to understand and reproduce fundamental knowledge about the …",
+   "voraussetzungen": "-",
+   "pruefung": "The grading of the module is based on a written exam (120 Minutes). First, the written form of the exam allows a comprehensive assessment of students' knowledge and understanding of the basic principles of entrepreneurship. They will answer questions about the concepts explaining the mindset of entrepreneurial individuals and the management of entrepreneurial firms as introduced in the lecture. They will also answer questions about basic definitions of specific types of entrepreneurship and …",
+   "bereiche": [
+    "MM_F"
+   ],
+   "pfade": [
+    "Mastermodule › Ingenieurwissenschaftliche Flexibilisierung (bis maximal 15 Credits) › Interdisziplinäre Mastermodule › Wirtschaftswissenschaften"
    ],
    "fokus": [
     "wirtschaft"
@@ -20529,10 +20687,10 @@
    "lehrstuhl": "Studiengangsbündel Mechanical Engineering",
    "verantwortlich": "Michael Zäh",
    "praesenz": "15",
-   "inhalt": "Experimentelle, konstruktive oder theoretische Bearbeitung und Lösung eines Problems aus dem Bereich des Masterstudiengangs.\nAnwendung erlernter und selbstständige Entwicklung von Methoden und Lösungsansätzen.\nErstellung und Anwendung eines Projektplanes inkl. Meilensteinen und Zeitmanagement.\nKritische Plausibilitätsprüfung der gewonnen Ergebnisse und Erkenntnisse.\nDarstellung und Präsentation von eigenen wissenschaftlichen Erkenntnissen.\nEigenständiges Verfassen einer wissenschaftlichen Ausarbeitung gemäß den Qualitätskriterien guter wissenschaftlicher Praxis.",
+   "inhalt": "- Experimentelle, konstruktive oder theoretische Bearbeitung und Lösung eines Problems aus dem Bereich des Masterstudiengangs\n- Anwendung erlernter und selbstständige Entwicklung von Methoden und Lösungsansätzen\n- Erstellung und Anwendung eines Projektplanes inkl. Meilensteinen und Zeitmanagement\n- Kritische Plausibilitätsprüfung der gewonnen Ergebnisse und Erkenntnisse\n- Darstellung und Präsentation von eigenen wissenschaftlichen Erkenntnissen\n- Eigenständiges Verfassen einer wissenschaftlichen Ausarbeitung gemäß den Qualitätskriterien guter wissenschaftlicher Praxis",
    "lernziele": "Nach dem erfolgreichen Absolvieren des Moduls sind die Studierenden in der Lage, ihr vertieftes Fachwissen und die methodische Lösungsfindungskompetenz auch auf unübliche, neue oder hochkomplexe Probleme und Aufgabenstellungen im Themenfeld des Masterstudiengangs anzuwenden bzw. auf diesen zu transferieren. Sie können diese eigenständig bearbeiten und mit dem Fachwissen aus dem Studium sowie mit relevanter Fachliteratur, die selbstständig herangezogen wird, eigene Methoden und Lösungsansätze entwerfen. Ihre Ergebnisse können sie auswerten, zusammenfassen und auf Plausibilität überprüfen. Auf …",
-   "voraussetzungen": "Siehe FPSO, § 46, Abs. 2.\nDie vorzeitige Zulassung kann erfolgen, wenn mindestens 80 Credits erreicht wurden (Beschluss des Masterprüfungsausschusses Maschinenwesen).",
-   "pruefung": "Die Modulprüfung erfolgt in Form einer wissenschaftlichen Ausarbeitung. Diese umfasst neben der schriftlichen Ausformulierung einer Master's Thesis einen abschließenden mündlichen Vortrag und einen vorbereitenden schriftlichen Bericht.\n\nMaster's Thesis: Die Master's Thesis ist eine schriftliche Leistung (Prüfungsleistung, 100% der Modulnote), in der eine anspruchsvolle wissenschaftliche bzw. wissenschaftlich-anwendungsorientierte Fragestellung mit Methoden des Masterstudiengang bearbeitet wird. …",
+   "voraussetzungen": "Siehe § 46 (2) FPSO: Der Abschluss des Moduls Master’s Thesis soll in der Regel die letzte Prüfungsleistung darstellen. Die vorzeitige Zulassung kann erfolgen, wenn mindestens 80 Credits erreicht wurden (Beschluss des Masterprüfungsausschusses Maschinenwesen).",
+   "pruefung": "Der Abschluss des Moduls Master’s Thesis besteht aus einer wissenschaftlichen Ausarbeitung, einer Präsentation über deren Inhalt und dem Bericht als Abschluss der Themenfindungsphase. Die Präsentation und der Bericht gehen nicht in die Benotung ein.\n\nMaster's Thesis: Die Master's Thesis ist eine schriftliche Leistung (Prüfungsleistung, 100% der Modulnote), in der eine anspruchsvolle wissenschaftliche bzw. wissenschaftlich-anwendungsorientierte Fragestellung mit den wissenschaftlichen Methoden …",
    "bereiche": [
     "MT"
    ],
@@ -22087,6 +22245,36 @@
    "fokus": [
     "mechanik",
     "entwicklung"
+   ],
+   "bautAuf": [],
+   "grundlageFuer": [],
+   "vorausWeich": false
+  },
+  {
+   "id": "5035543",
+   "kennung": "ED170026",
+   "titel": "Multifunktionale Biopolymerbeschichtungen für Medizinprodukte",
+   "titelEn": "Multifunctional Biopolymer Coatings for Medical Devices",
+   "ects": 4,
+   "turnus": "WiSe+SoSe",
+   "sprache": "de/en",
+   "spracheRaw": "Deutsch/Englisch",
+   "lehrstuhl": "Professur für Biopolymermaterialien (Prof. Lieleg)",
+   "verantwortlich": "Oliver Lieleg",
+   "praesenz": "60",
+   "inhalt": "The characterization of biopolymer coatings for biomedical applications requires a set of complex techniques including technical and biological assays. Moreover, technical and biological surfaces show a wide range of tribological behavior when biological, macromolecular lubricants are employed on them. In this lab course, the students will perform a range of selected experiments, in which the complex material behavior of biopolymer-based coatings is studied. Moreover, the students will receive an introduction to the statistical evaluation of research data.\n\nThe experiments are divided into seven parts:\n1. Generation of macromolecular (mucin) coatings on medical surfaces: Biopolymer coatings will be created on different samples by coupling macromolecules onto them using a dip-coating process. In this experiment, the students will generate mucin coatings on medically relevant polymeric …",
+   "lernziele": "After successful completion of the module, the students are able to:\n- perform data acquisition and analysis\n- investigate the properties of biopolymer coatings\n- document the experiments including the employed methods and obtained results; \n- perform literature research\n- discuss the obtained data in the context of existing literature",
+   "voraussetzungen": "Basic knowledge about physical and chemical principles (high school level) is required.",
+   "pruefung": "The module is examined by a laboratory assignment in form of a pass/fail requirement. The students perform a series of experiments in a wet chemistry/biology lab. The lab work contains different sets of experiments evaluating the material properties of biopolymer-based coatings. Overall, the grading will be assessed on the performance in the experimental part, on the correct processing of the obtained data and on the final report. In doing so, the students show their ability to perform …",
+   "bereiche": [
+    "HP"
+   ],
+   "pfade": [
+    "Hochschulpraktika › Hochschul-Praktika"
+   ],
+   "fokus": [
+    "medizin",
+    "material"
    ],
    "bautAuf": [],
    "grundlageFuer": [],
