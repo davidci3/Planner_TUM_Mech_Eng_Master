@@ -1,7 +1,7 @@
 {
  "studiengang": "M.Sc. Maschinenwesen (TUM School of Engineering and Design)",
  "spo": "[20241] Maschinenwesen",
- "stand": "2026-11-30",
+ "stand": "2026-12-07",
  "studienjahr": "2026/27",
  "quellen": [
   {
@@ -16260,7 +16260,7 @@
    "inhalt": "This module consists of two building blocks:\nFirst, it provides a basic introduction to contentious politics, with a strong focus on the impact of information technologies on political mobilization, i.e., violent and non-violent collective action and political violence (e.g., protests, riots, armed groups, civil wars, post-conflict stability). New information technologies are a double-edged sword. While they can enable swift collective action and easy coordination of protesters\nor other contestants of the government, governments can also use new communication technologies as an effective tool of surveillance, information manipulation, and oppression. This course looks at how information\ntechnologies and their development influence and change strategies of political actors.\nSecondly, it offers an introduction to research designs in this area. This includes a general introduction to …",
    "lernziele": "Upon the completion of the module, students are\n• able to define basic concepts and terms in the research area of contentious politics\n• able to summarize and critically evaluate seminal theories of political mobilization\n• able to apply these theories to analyze the impact of information technologies on political mobilization.\n• able to compare the impact of impact of old information technologies with the impact of new information technologies on political mobilization.\n• able to summarize, interpret, and assess the findings of influential empirical studies.\n• able to critically evaluate …",
    "voraussetzungen": "Quantitative methods",
-   "pruefung": "The assessment for this module is a learning portfolio. Throughout the semester, students compile a collection of work that documents their engagement with the course content, their progress in developing research skills, and their achievement of the intended learning outcomes. The learning portfolio consists of a seminar paper (70%), a moderation and presentation of one seminar session (5%), and two additional portfolio elements (25%) in the form of a research proposal and presentation as well …",
+   "pruefung": "The assessment for this module is a learning portfolio. Throughout the semester, students compile a collection of work that documents their engagement with the course content, their progress in developing research skills, and their achievement of the intended learning outcomes. The learning portfolio consists of a seminar paper (70%), a moderation and presentation of one seminar session (5%), and two additional portfolio elements (25%) in the form of a research proposal (done at home, 3 pages) …",
    "bereiche": [
     "UE_E"
    ],
@@ -28744,7 +28744,7 @@
    "sprache": "en",
    "spracheRaw": "Englisch",
    "lehrstuhl": "Professur für Digital Fabrication (Prof. Dörfler)",
-   "verantwortlich": "",
+   "verantwortlich": "Kathrin Dörfler",
    "praesenz": "60",
    "inhalt": "1. Einführung in grundlegende Methoden der Digitalen Fertigung in Architektur und Bauwesen.\n2. Einführung in die Software Rhino und Grasshopper, der Programmiersprache Python, \nsowie in das Open-Source-Framework COMPAS (https://compas-dev.github.io/) und COMPAS_FAB (https://gramaziokohler.github.io/compas_fab) für den Architektur und Bauwesen-Sektor.\n3. Einführung in grundlegende Datenstrukturen für die Modellierung und Verarbeitung von Architekturge-ometrie.\n4. Einführung in grundlegende Datenstrukturen für die Modellierung von robotisch gestützten bzw. digita-len Fertigungsprozessen\n5. Überblick über parametrische und algorithmische Designmethoden sowie der damit verbundenen robo-tischen Fertigungstechniken mit der \n6. Einführung in Grundlagen der Roboterprogrammierung und Schnittstellen\n7. Domänenspezifischer Fallstudien (z.B. roboterisches Assemblieren von Mauerwerk, robotischer …",
    "lernziele": "Nach erfolgreicher Teilnahme am Modul sind die Studierenden in der Lage \n• den Umfang und die Relevanz von computergestützten Methoden für die Architektur und das Bauwesen zu verstehen\n• grundlegene Datenstrukturen der computergestützten Modellierung von Architekturgeometrie zu verstehen\n• den theoretischen Hintergrund grundlegender Datenstrukturen für die digitale Fertigung von Gebäuden und Gebäudekomponenten zu erfassen,\n• die Grundprinzipien von algorithmischen und parametrischen Designmethoden anzuwenden,\n• grundlegender Versionen der gängigen Algorithmen in Bezug auf Architekturgeometrie …",
